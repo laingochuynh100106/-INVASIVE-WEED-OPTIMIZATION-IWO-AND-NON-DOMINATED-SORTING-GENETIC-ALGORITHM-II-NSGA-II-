@@ -1,0 +1,6 @@
+{
+  "name": "IWO vs NSGA-II — So sánh Thuật toán Tối ưu Đa mục tiêu",
+  "description": "Ứng dụng mô phỏng, thực nghiệm và so sánh hai thuật toán tối ưu đa mục tiêu Invasive Weed Optimization (IWO) và Non-Dominated Sorting Genetic Algorithm II (NSGA-II).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

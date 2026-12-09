@@ -1,0 +1,16 @@
+.dashboard-shell {
+  min-height: 100vh;
+  display: flex;
+  background-color: #F4F7FB;
+}
+
+.sidebar-navy {
+  background: linear-gradient(180deg, #0D213F 0%, #102A50 100%);
+  color: #E2E8F0;
+}
+
+.banner-tech {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0D254D 0%, #15428B 55%, #1E5BB8 100%);
+}

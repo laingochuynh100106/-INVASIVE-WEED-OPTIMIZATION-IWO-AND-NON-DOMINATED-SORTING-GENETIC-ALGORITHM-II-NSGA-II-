@@ -1,0 +1,38 @@
+:root {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --navy-950: #091830;
+  --navy-900: #0F2544;
+  --navy-800: #16335B;
+  --blue-600: #2563EB;
+  --orange-600: #EA580C;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F4F7FB;
+  color: #0F172A;
+}
+
+.tabular-nums,
+.font-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  aside,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    margin-left: 0 !important;
+    padding: 0 !important;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+  .print-break-inside-avoid {
+    break-inside: avoid;
+  }
+}
